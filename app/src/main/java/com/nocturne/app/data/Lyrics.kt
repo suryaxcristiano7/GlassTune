@@ -984,8 +984,8 @@ object LyricsApi {
         fun attempt(client: OkHttpClient): Pair<String?, String> {
             return try {
                 val req = Request.Builder().url(url)
-                    .header("User-Agent", "GlassTune/1.9.7 (Android music player)")
-                    .header("Lrclib-Client", "GlassTune v1.9.7")
+                    .header("User-Agent", "GlassTune/2.0.0 (Android music player)")
+                    .header("Lrclib-Client", "GlassTune v2.0.0")
                     .build()
                 client.newCall(req).execute().use { r ->
                     val body = if (r.isSuccessful) r.body?.string() else null
@@ -1011,8 +1011,8 @@ object LyricsApi {
             val conn = java.net.URL(url).openConnection() as java.net.HttpURLConnection
             conn.connectTimeout = 10_000
             conn.readTimeout = 20_000
-            conn.setRequestProperty("User-Agent", "GlassTune/1.9.7 (Android music player)")
-            conn.setRequestProperty("Lrclib-Client", "GlassTune v1.9.7")
+            conn.setRequestProperty("User-Agent", "GlassTune/2.0.0 (Android music player)")
+            conn.setRequestProperty("Lrclib-Client", "GlassTune v2.0.0")
             val text = if (conn.responseCode in 200..299) {
                 conn.inputStream.bufferedReader().readText()
             } else null

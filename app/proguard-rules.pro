@@ -1,0 +1,12 @@
+# TechyProtect: R8 obfuscation + shrinking (max safe protection layer)
+-optimizationpasses 5
+-allowaccessmodification
+-repackageclasses ''
+-keepattributes *Annotation*,Signature,InnerClasses,EnclosingMethod
+-dontwarn org.mozilla.**
+-keep class org.schabi.newpipe.extractor.** { *; }
+-keep class org.mozilla.javascript.** { *; }
+-keep class com.nocturne.app.MainActivity { *; }
+-keep class com.nocturne.app.NocturneApp { *; }
+-keep class com.nocturne.app.player.PlaybackService { *; }
+-keep class com.nocturne.app.player.DownloadService { *; }

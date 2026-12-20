@@ -698,7 +698,7 @@ fun SettingsScreen(
                     Text(
                         label,
                         style = MaterialTheme.typography.bodyMedium,
-                        color = NocturneColors.Accent,
+                        color = LocalAccent.current,
                         modifier = Modifier
                             .clickable {
                                 runCatching {

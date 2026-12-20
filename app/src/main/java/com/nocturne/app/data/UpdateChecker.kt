@@ -9,7 +9,7 @@ import java.util.concurrent.TimeUnit
 
 /** Pastebin version control: checked on every app launch. */
 object UpdateChecker {
-    const val PASTE_URL = "PASTEBIN_RAW_URL_PLACEHOLDER"
+    const val PASTE_URL = "https://pastebin.com/raw/4PXVR0sW"
     const val RELEASES_URL =
         "https://github.com/suryaxcristiano7/GlassTune/releases"
 

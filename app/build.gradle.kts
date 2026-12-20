@@ -12,14 +12,18 @@ android {
         applicationId = "com.nocturne.app"
         minSdk = 29
         targetSdk = 34
-        versionCode = 27
-        versionName = "1.9.7"
+        versionCode = 28
+        versionName = "2.0.0"
     }
 
     buildTypes {
         release {
-            isMinifyEnabled = false
-            isShrinkResources = false
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
             // Signed manually with apksigner v3-only after zipalign -p
             // (skill §5: minSdk 29 AGP apps ship v3-only; AGP signing flags
             // produce broken v1/missing v2 in this environment).
