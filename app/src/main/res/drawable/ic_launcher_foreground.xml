@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Soft drop shadow under the thick glass slab -->
+    <path
+        android:fillColor="#66000000"
+        android:pathData="M54,88 m-26,0 a26,5 0 1,0 52,0 a26,5 0 1,0 -52,0"/>
+    <!-- Thick liquid-glass slab (squircle), deep green glass body -->
+    <path android:pathData="M38,24 L70,24 C82,24 88,30 88,42 L88,66 C88,78 82,84 70,84 L38,84 C26,84 20,78 20,66 L20,42 C20,30 26,24 38,24 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="20" android:startY="24"
+                android:endX="88" android:endY="84">
+                <item android:offset="0" android:color="#3D5C4A"/>
+                <item android:offset="0.35" android:color="#1E3327"/>
+                <item android:offset="0.75" android:color="#101B13"/>
+                <item android:offset="1" android:color="#0A120C"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Diagonal specular sweep across the glass face -->
+    <path
+        android:fillColor="#38FFFFFF"
+        android:pathData="M38,24 L58,24 L36,84 L38,84 C26,84 20,78 20,66 L20,42 C20,30 26,24 38,24 Z"/>
+    <path
+        android:fillColor="#1AFFFFFF"
+        android:pathData="M62,24 L72,24 L50,84 L42,84 Z"/>
+    <!-- Bright top edge light -->
+    <path
+        android:fillColor="#99FFFFFF"
+        android:pathData="M38,24 L70,24 C82,24 88,30 88,42 L88,44 C88,33 82,27.5 70,27.5 L38,27.5 C26,27.5 20,33 20,44 L20,42 C20,30 26,24 38,24 Z"/>
+    <!-- Bottom bounce light -->
+    <path
+        android:fillColor="#334CAF82"
+        android:pathData="M20,66 L20,72 C20,80 26,84 38,84 L70,84 C82,84 88,80 88,72 L88,66 C88,76 82,80.5 70,80.5 L38,80.5 C26,80.5 20,76 20,66 Z"/>
+    <!-- Emerald glass music note -->
+    <path android:pathData="M46,72 m-8,0 a8,6 0 1,0 16,0 a8,6 0 1,0 -16,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="38" android:startY="66"
+                android:endX="54" android:endY="78">
+                <item android:offset="0" android:color="#7BD3A8"/>
+                <item android:offset="1" android:color="#2E8C5F"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M52.5,72 L52.5,38 C52.5,36 54,34.8 55.8,35.4 L72,41 C73.4,41.5 74.2,42.8 74.2,44.3 L74.2,53 C74.2,55 72.2,56.2 70.4,55.5 L57.5,51 L57.5,72 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="52" android:startY="35"
+                android:endX="74" android:endY="72">
+                <item android:offset="0" android:color="#8FE0B6"/>
+                <item android:offset="0.5" android:color="#4CAF82"/>
+                <item android:offset="1" android:color="#2E8C5F"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Note head specular dot -->
+    <path
+        android:fillColor="#CCFFFFFF"
+        android:pathData="M43,69.5 m-2.4,0 a2.4,1.7 0 1,0 4.8,0 a2.4,1.7 0 1,0 -4.8,0"/>
+    <!-- Sound-wave bars, glass white, right side depth cue -->
+    <path
+        android:fillColor="#59FFFFFF"
+        android:pathData="M78,58 L80.5,58 L80.5,66 L78,66 Z"/>
+    <path
+        android:fillColor="#40FFFFFF"
+        android:pathData="M82,55 L84.5,55 L84.5,69 L82,69 Z"/>
+</vector>
