@@ -1,8 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="370" viewBox="0 0 1200 370">
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#04150d"/><stop offset="1" stop-color="#02100a"/></linearGradient>
 <linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2ee59d"/><stop offset="1" stop-color="#8affd1"/></linearGradient></defs>
-<rect width="1200" height="340" rx="32" fill="url(#g)"/>
-<rect x="2" y="2" width="1196" height="336" rx="30" fill="none" stroke="url(#a)" stroke-opacity=".35" stroke-width="2"/>
-<text x="60" y="62" font-family="Segoe UI,Arial" font-size="38" font-weight="800" fill="#fff">🎛️ Audio Lab</text>
-<rect x="60" y="76" width="180" height="5" rx="2.5" fill="url(#a)"><animate attributeName="width" values="0;180" dur="1s" fill="freeze"/></rect>
-<g opacity="0"><animate attributeName="opacity" values="0;1" begin="0.2s" dur="0.6s" fill="freeze"/><text x="60" y="105" font-size="26">🌙</text><text x="105" y="105" font-family="Segoe UI,Arial" font-size="25" fill="#dff7ea">Lofi — 0.92x speed, key −1, small-room reverb 85%</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" begin="0.45s" dur="0.6s" fill="freeze"/><text x="60" y="149" font-size="26">🎧</text><text x="105" y="149" font-family="Segoe UI,Arial" font-size="25" fill="#dff7ea">Slowed + Reverb, Sped Up, Nightcore, Deep Voice</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" begin="0.7s" dur="0.6s" fill="freeze"/><text x="60" y="193" font-size="26">🎚️</text><text x="105" y="193" font-family="Segoe UI,Arial" font-size="25" fill="#dff7ea">Key ±12 semitones and tempo 0.5–2x, independent</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" begin="0.95s" dur="0.6s" fill="freeze"/><text x="60" y="237" font-size="26">🔊</text><text x="105" y="237" font-family="Segoe UI,Arial" font-size="25" fill="#dff7ea">5-band EQ, bass, surround, reverb amount control</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" begin="1.2s" dur="0.6s" fill="freeze"/><text x="60" y="281" font-size="26">⚡</text><text x="105" y="281" font-family="Segoe UI,Arial" font-size="25" fill="#dff7ea">In-player DSP — dry signal always stays at 100%</text></g></svg>
+<rect width="1200" height="370" rx="32" fill="url(#g)"/>
+<rect x="2" y="2" width="1196" height="366" rx="30" fill="none" stroke="url(#a)" stroke-opacity=".35" stroke-width="2"/>
+<text x="60" y="64" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="39" font-weight="800" letter-spacing="0.5" fill="#ffffff">Audio Lab</text>
+<rect x="62" y="80" width="180" height="5" rx="2.5" fill="url(#a)"><animate attributeName="width" values="0;180" dur="1s" fill="freeze"/></rect>
+<g opacity="0"><animate attributeName="opacity" values="0;1" begin="0.2s" dur="0.55s" fill="freeze"/>
+<circle cx="84" cy="120" r="21" fill="#2ee59d" fill-opacity="0.10" stroke="#2ee59d" stroke-opacity="0.35"/>
+<g transform="translate(72,108)"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z" fill="#2ee59d"/></g>
+<text x="128" y="128" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="25" fill="#dff7ea">Lofi — 0.92x speed, key −1, small-room reverb 85%</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" begin="0.42000000000000004s" dur="0.55s" fill="freeze"/>
+<circle cx="84" cy="172" r="21" fill="#2ee59d" fill-opacity="0.10" stroke="#2ee59d" stroke-opacity="0.35"/>
+<g transform="translate(72,160)"><path d="M4 15v-2a8 8 0 0 1 16 0v2" fill="none" stroke="#2ee59d" stroke-width="2" stroke-linecap="round"/><rect x="3" y="14" width="4" height="7" rx="2" fill="#2ee59d"/><rect x="17" y="14" width="4" height="7" rx="2" fill="#2ee59d"/></g>
+<text x="128" y="180" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="25" fill="#dff7ea">Slowed + Reverb, Sped Up, Nightcore, Deep Voice</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" begin="0.64s" dur="0.55s" fill="freeze"/>
+<circle cx="84" cy="224" r="21" fill="#2ee59d" fill-opacity="0.10" stroke="#2ee59d" stroke-opacity="0.35"/>
+<g transform="translate(72,212)"><path d="M5 7h9M18 7h1M5 12h3M12 12h7M5 17h11M20 17h-1" stroke="#2ee59d" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="7" r="2.2" fill="none" stroke="#2ee59d" stroke-width="2"/><circle cx="10" cy="12" r="2.2" fill="none" stroke="#2ee59d" stroke-width="2"/><circle cx="18" cy="17" r="2.2" fill="none" stroke="#2ee59d" stroke-width="2"/></g>
+<text x="128" y="232" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="25" fill="#dff7ea">Key ±12 semitones and tempo 0.5–2x, independent</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" begin="0.8600000000000001s" dur="0.55s" fill="freeze"/>
+<circle cx="84" cy="276" r="21" fill="#2ee59d" fill-opacity="0.10" stroke="#2ee59d" stroke-opacity="0.35"/>
+<g transform="translate(72,264)"><path d="M3 12h3l2-6 3 12 3-9 2 3h5" fill="none" stroke="#2ee59d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="128" y="284" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="25" fill="#dff7ea">5-band EQ, bass, surround, reverb amount control</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" begin="1.08s" dur="0.55s" fill="freeze"/>
+<circle cx="84" cy="328" r="21" fill="#2ee59d" fill-opacity="0.10" stroke="#2ee59d" stroke-opacity="0.35"/>
+<g transform="translate(72,316)"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z" fill="#2ee59d"/></g>
+<text x="128" y="336" font-family="'Trebuchet MS','Segoe UI',Verdana,sans-serif" font-size="25" fill="#dff7ea">In-player DSP — dry signal always stays at 100%</text></g></svg>
